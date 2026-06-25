@@ -19,11 +19,11 @@ jobs:
       - name: Verify release
         run: npm run verify:release
 
-      - name: Verify repo shape
-        run: npm run verify:repo
-
       - name: Clean local state from verify run
         run: bash tools/release/clean-local-state.sh --yes
+
+      - name: Verify repo shape
+        run: npm run verify:repo
 
       - name: Verify export cleanliness
         run: npm run verify:export-clean

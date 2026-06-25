@@ -44,6 +44,7 @@ function main() {
   };
 
   process.stdout.write(`${JSON.stringify(result, null, 2)}\n`);
+  process.exitCode = result.ok ? 0 : 1;
 }
 
 main();
